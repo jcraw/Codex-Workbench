@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crawboard"
+  short_description: "Bootstrap AGENTS.md for new repos"
+  default_prompt: "Use $crawboard to create a root AGENTS.md for this repo."
